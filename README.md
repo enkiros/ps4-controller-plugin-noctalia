@@ -205,6 +205,7 @@ rm -rf "${XDG_STATE_HOME:-$HOME/.local/state}/noctalia/plugins/data/enkiros/ps4-
 ```text
 .
 ├── README.md
+├── AGENTS.md
 ├── LICENSE
 ├── .gitignore
 ├── .gitattributes
