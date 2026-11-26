@@ -1,0 +1,21 @@
+# OS / file manager
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+
+# Logs and local runtime data
+*.log
+*.tmp
+lightbar.json
+
+# Local test output
+/tmp/
+/out/

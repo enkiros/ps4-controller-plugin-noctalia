@@ -1,0 +1,15 @@
+# Allow local users to control the lightbar of Sony controllers
+# (DualShock 4 / DualShock 4 v2 / DualSense) without root.
+#
+# Sysfs attributes have no device node, so TAG+="uaccess" does not apply to
+# them. A short RUN helper chmods the brightness attribute when the kernel
+# creates it instead.
+#
+# Installed by the plugin's "Set up permissions" button, or manually:
+#   sudo install -m 0644 90-ps4-controller-leds.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules
+#   sudo udevadm trigger --subsystem-match=leds
+
+ACTION=="add|change", SUBSYSTEM=="leds", KERNEL=="input*:red", ATTRS{id/vendor}=="054c", TEST=="brightness", RUN+="/bin/chmod 0666 /sys%p/brightness"
+ACTION=="add|change", SUBSYSTEM=="leds", KERNEL=="input*:green", ATTRS{id/vendor}=="054c", TEST=="brightness", RUN+="/bin/chmod 0666 /sys%p/brightness"
+ACTION=="add|change", SUBSYSTEM=="leds", KERNEL=="input*:blue", ATTRS{id/vendor}=="054c", TEST=="brightness", RUN+="/bin/chmod 0666 /sys%p/brightness"

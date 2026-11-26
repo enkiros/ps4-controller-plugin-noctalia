@@ -1,0 +1,52 @@
+{
+  "panel": {
+    "title": "PS4 Controller",
+    "refresh": "Refresh",
+    "close": "Close",
+    "lightbar": "Lightbar",
+    "on": "On",
+    "off": "Off",
+    "intensity": "Intensity",
+    "no_controller": "No controller connected",
+    "no_controller_hint": "Connect a DualShock 4 or DualSense over Bluetooth or USB.",
+    "no_lightbar": "No lightbar exposed by this controller",
+    "permission": "The lightbar is read-only for your user. Install the bundled udev rule once to control it without root.",
+    "setup": "Set up permissions",
+    "setting_up": "Setting up…",
+    "retry": "Retry",
+    "setup_done": "Lightbar permissions updated.",
+    "setup_failed": "Could not update the udev rule",
+    "setup_missing": "The bundled udev rule file is missing.",
+    "manual_title": "Permission command copied",
+    "manual_body": "Run the copied command in a terminal, then press Retry."
+  },
+  "widget": {
+    "disconnected": "No PS4 controller connected",
+    "click_hint": "Click for lightbar controls"
+  },
+  "status": {
+    "charging": "Charging",
+    "full": "Full",
+    "discharging": "On battery",
+    "not_charging": "Not charging",
+    "unknown": "Unknown"
+  },
+  "settings": {
+    "default_color": {
+      "label": "Default color",
+      "description": "Lightbar color used until you pick another one from the panel."
+    },
+    "default_intensity": {
+      "label": "Default intensity",
+      "description": "Lightbar brightness used until you change it from the panel."
+    },
+    "auto_apply": {
+      "label": "Reapply on connect",
+      "description": "Restore the saved lightbar color when a controller connects."
+    },
+    "hide_when_disconnected": {
+      "label": "Hide when disconnected",
+      "description": "Hide the bar widget when no controller is connected."
+    }
+  }
+}

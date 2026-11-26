@@ -1,0 +1,63 @@
+id = "enkiros/ps4-controller"
+name = "PS4 Controller"
+version = "1.0.0"
+plugin_api = 41
+author = "enkiros"
+license = "MIT"
+icon = "device-gamepad-2"
+description = "Battery level and lightbar control for DualShock 4 / DualSense controllers."
+tags = ["hardware", "gaming"]
+dependencies = []
+
+# Shared defaults. The panel stores the values picked at runtime in the
+# plugin's data directory, so these only seed the very first run.
+[[setting]]
+key = "default_color"
+type = "color"
+label_key = "settings.default_color.label"
+description_key = "settings.default_color.description"
+default = "#0055FF"
+
+[[setting]]
+key = "default_intensity"
+type = "int"
+label_key = "settings.default_intensity.label"
+description_key = "settings.default_intensity.description"
+default = 60
+min = 0
+max = 100
+step = 5
+
+[[setting]]
+key = "auto_apply"
+type = "bool"
+label_key = "settings.auto_apply.label"
+description_key = "settings.auto_apply.description"
+default = true
+
+[[widget]]
+id = "battery"
+entry = "widget.luau"
+
+  [[widget.setting]]
+  key = "hide_when_disconnected"
+  type = "bool"
+  label_key = "settings.hide_when_disconnected.label"
+  description_key = "settings.hide_when_disconnected.description"
+  default = true
+
+[[panel]]
+id = "control"
+entry = "panel.luau"
+width = 380
+height = 620
+placement = "floating"
+position = "center"
+
+[[shortcut]]
+id = "open"
+entry = "shortcut.luau"
+
+[[service]]
+id = "watcher"
+entry = "service.luau"
