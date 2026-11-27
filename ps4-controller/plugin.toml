@@ -1,6 +1,6 @@
 id = "enkiros/ps4-controller"
 name = "PS4 Controller"
-version = "1.0.0"
+version = "1.0.1"
 plugin_api = 41
 author = "enkiros"
 license = "MIT"
@@ -51,8 +51,8 @@ id = "control"
 entry = "panel.luau"
 width = 380
 height = 620
-placement = "floating"
-position = "center"
+placement = "attached"
+position = "auto"
 
 [[shortcut]]
 id = "open"

@@ -152,6 +152,9 @@ values change consistently with `channel * intensity / 100`.
 - `widget.luau` uses the imperative `barWidget.*` API.
 - `panel.luau` renders a declarative `ui.*` tree and is host-sized
   (`width = 380`, `height = 620`).
+- The panel uses `placement = "attached"` and `position = "auto"` so it slides
+  down from the bar like native Noctalia panels. Keep this behavior; switching
+  to `floating` / `center` puts it in the middle of the screen.
 - The panel probes write access by writing the current brightness value back.
   This is intentional: it surfaces the permission error before the user changes
   a control.

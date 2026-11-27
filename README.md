@@ -40,8 +40,6 @@ Noctalia.
    cd ~/dev/ps4-controller-plugin-noctalia
    ```
 
-   Replace `<your-user>` with the GitHub account that hosts the repository.
-
 2. Add the checkout as a local plugin source and enable the plugin:
 
    ```sh
@@ -100,7 +98,8 @@ the panel and press **Retry** or reinstall the rule.
 
 ## Usage
 
-- Click the bar widget or the Control Center tile to open the panel.
+- Click the bar widget or the Control Center tile to open the panel. It slides
+  down from the bar like Noctalia's built-in panels.
 - The panel lists every connected controller with battery percentage, charging
   state, MAC address, and a lightbar-presence indicator.
 - The color picker, intensity slider, and toggle apply immediately to every
